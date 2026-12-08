@@ -8,7 +8,7 @@
     <meta property="og:title" content="Flux Studio AI">
     <meta property="og:description" content="Crie vídeos com IA usando créditos no app. Pacotes a partir de R$30 para testar ideias e publicar mais conteúdo.">
     <meta property="og:type" content="website">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=muse-1">
     <!-- Meta Pixel Code -->
     <script>
       !function(f,b,e,v,n,t,s)
@@ -29,7 +29,7 @@
   </head>
   <body>
     <header class="site-header" aria-label="Cabecalho">
-      <a class="brand" href="#inicio" aria-label="Flux Studio AI">
+      <a class="brand" href="#muse" aria-label="Flux Studio AI">
         <span class="brand-mark">F</span>
         <span>
           <strong>Flux Studio</strong>
@@ -37,6 +37,7 @@
         </span>
       </a>
       <nav class="nav-links" aria-label="Navegacao principal">
+        <a href="#muse">Muse</a>
         <a href="#exemplos">Exemplos</a>
         <a href="#precos">Preços</a>
         <a href="#faq">FAQ</a>
@@ -45,6 +46,88 @@
     </header>
 
     <main>
+      <section class="muse-band" id="muse" aria-labelledby="muse-title">
+        <div class="section-inner">
+          <div class="muse-lead">
+            <div>
+              <p class="eyebrow">Guia do Flux Studio</p>
+              <h1 id="muse-title">Copie e cole<br>no seu <strong>Muse</strong></h1>
+            </div>
+            <div class="muse-start">
+              <p>Abra o Flux Studio e entre na sua conta. Cole as instruções no Muse, envie uma foto e diga quantos vídeos quer criar.</p>
+              <button type="button" class="muse-copy" id="muse-copy" hidden>
+                <span class="copy-icon" aria-hidden="true"></span>Copiar instruções para o Muse
+              </button>
+              <p id="muse-feedback" role="status"></p>
+            </div>
+          </div>
+          <details class="muse-details" id="muse-instrucoes">
+            <summary>Ler instruções completas</summary>
+            <article class="muse-text" id="muse-text" aria-label="Instruções para colar no Muse">
+              <p>Você é o meu assistente de vídeos do Flux Studio. Quando eu mandar uma foto e disser quantos vídeos quero, siga estas regras.</p>
+
+              <h3>Como gerar os vídeos</h3>
+              <ol>
+                <li>Use a minha foto como referência em todos os clipes. Preserve o mesmo rosto, roupa, cenário e produto.</li>
+                <li>Se eu não mandar foto, crie uma imagem de referência e me mostre antes de gerar os vídeos.</li>
+                <li>Gere no Flux Studio pelo navegador. Deixo o site fluxstudioai.com.br aberto, com a minha conta conectada. Se estiver na página inicial, use “Entrar no App”.</li>
+                <li>Antes de gerar, me mostre o modelo, a quantidade de clipes e o orçamento total em créditos. Espere a minha autorização.</li>
+              </ol>
+
+              <h3>Autorização do jeito que eu preferir</h3>
+              <ul>
+                <li>Se eu pedir vários vídeos, peça uma autorização pelo total. Por exemplo, 6 vídeos × 4 clipes Veo3 × 5 créditos = 120 créditos.</li>
+                <li>Se eu preferir autorizar clipe por clipe, peça a minha autorização para cada um.</li>
+                <li>Se um clipe falhar no fornecedor, confira o pedido e o estorno no extrato. Depois que o crédito voltar, gere um único substituto com o mesmo custo e os mesmos parâmetros aprovados, sem pedir nova autorização. Se o substituto também falhar, me avise.</li>
+                <li>Se houver defeito de qualidade, como uma palavra errada ou um objeto deformado, me diga qual clipe e qual foi o problema. Antes de refazer, informe o custo exato e peça nova autorização. Uma nova versão custa mais 5 créditos no Veo3, 40 no Grok de 10 segundos ou 50 no Grok de 15 segundos.</li>
+              </ul>
+
+              <h3>Como escrever a fala</h3>
+              <ul>
+                <li>Escreva de 16 a 19 palavras por clipe de 8 segundos.</li>
+                <li>Comece com um gancho forte nos primeiros segundos, como “Você não vai acreditar”.</li>
+                <li>Organize a fala nesta sequência: gancho → o que o Muse faz → prova de preço → urgência e chamada para ação.</li>
+                <li>Escreva as palavras em português com a grafia normal, como “comece”, “clique”, “baixe” e “hoje”.</li>
+                <li>Na fala, escreva marcas e nomes como devem ser pronunciados, incluindo FluxStudioAI, Muse e MCP.</li>
+                <li>Nas legendas, mantenha a grafia original: Muse, MCP, FluxStudioAI, Instagram, TikTok e comece.</li>
+              </ul>
+
+              <h3>Como pedir a imagem</h3>
+              <ul>
+                <li>Em cada clipe, peça movimentos suaves de câmera, com aproximação e afastamento.</li>
+                <li>Peça vídeo vertical em 9:16, 720p, com 8 segundos por clipe no Veo3 ou 15 segundos contínuos no Grok.</li>
+                <li>Confira o rosto, as deformações, a fala completa e os quadros finais de cada clipe. Corte o silêncio do final na edição.</li>
+                <li>Faça legenda karaokê palavra por palavra, com letra grande no meio da tela. Destaque uma palavra por trecho em amarelo e deixe as demais em branco.</li>
+              </ul>
+
+              <h3>Ferramentas para conferir cada clipe</h3>
+              <ul>
+                <li>Transcreva cada clipe com o Whisper. Compare a transcrição palavra por palavra com o roteiro para identificar palavras erradas ou cortadas.</li>
+                <li>Meça com o FFmpeg o volume e o silêncio no final. Corte o silêncio na edição, preservando a última palavra.</li>
+                <li>Compare os quadros com a foto de referência para conferir o rosto e identificar deformações, inclusive no fim do clipe.</li>
+                <li>Me mostre o vídeo para eu avaliar o movimento e a sincronia labial. A decisão final é minha. Se alguma ferramenta estiver indisponível, me diga qual conferência ficou pendente.</li>
+              </ul>
+
+              <h3>Depois de gerar</h3>
+              <ul>
+                <li>Junte os clipes, acrescente as legendas e me mostre o vídeo final antes de publicar.</li>
+                <li>Publique no Instagram, no TikTok e no YouTube no horário que eu escolher. Antes de publicar ou agendar, espere a minha aprovação do vídeo, da legenda, da conta e do horário.</li>
+                <li>No TikTok, use o TikTok Studio no navegador ou o Postiz. Marque que o vídeo foi feito com IA. Quando disponível na minha conta, o agendador gratuito do TikTok permite escolher de 15 minutos a 10 dias de antecedência.</li>
+                <li>No YouTube, use o YouTube Studio no navegador para enviar o vídeo com o título, a descrição e a miniatura.</li>
+                <li>Nunca invente preço, oferta, prazo ou promessa de vendas.</li>
+              </ul>
+
+              <h3>Preços que você precisa saber</h3>
+              <ul>
+                <li>Veo3 de 8 segundos: 5 créditos por clipe.</li>
+                <li>Grok de 10 segundos: 40 créditos por clipe. Grok de 15 segundos: 50 créditos por clipe.</li>
+                <li>Pacote de entrada: R$ 30 = 250 créditos = 50 vídeos Veo3 de 8 segundos.</li>
+                <li>Os créditos valem 30 dias.</li>
+              </ul>
+            </article>
+          </details>
+        </div>
+      </section>
       <section class="hero" id="inicio">
         <video class="hero-video" autoplay muted loop playsinline poster="" aria-hidden="true">
           <source src="https://media.fluxstudioai.com.br/landing/R2-upload-landing-pronto/hero-flux-studio.mp4?v=20260526" type="video/mp4">
@@ -52,7 +135,7 @@
         <div class="hero-scrim"></div>
         <div class="hero-content">
           <p class="eyebrow">Chegou ao Brasil</p>
-          <h1>Crie vídeos com IA para vender todos os dias</h1>
+          <h2 class="hero-title">Crie vídeos com IA para vender todos os dias</h2>
           <p class="hero-copy">
             O Flux Studio AI ajuda criadores, afiliados e negócios locais a transformar ideias em vídeos curtos com IA. Compre créditos por Pix, cartão de crédito ou débito e comece com pacotes a partir de R$30.
           </p>
@@ -273,6 +356,33 @@
       <a href="https://wa.me/5537988100700" target="_blank" rel="noopener" data-track-event="Contact" data-track-label="WhatsApp">WhatsApp</a>
     </footer>
     <script>
+      const copyButton = document.getElementById('muse-copy');
+      const guide = document.getElementById('muse-text');
+      const guideDetails = document.getElementById('muse-instrucoes');
+      const feedback = document.getElementById('muse-feedback');
+      copyButton.hidden = false;
+      copyButton.addEventListener('click', async () => {
+        const text = Array.from(guide.children, (block) => {
+          if (!block.matches('ul, ol')) return block.textContent.trim();
+          return Array.from(block.children, (item, index) => {
+            const prefix = block.tagName === 'OL' ? (index + 1) + '.' : '•';
+            return prefix + ' ' + item.textContent.trim();
+          }).join('\n');
+        }).join('\n\n');
+        try {
+          await navigator.clipboard.writeText(text);
+          feedback.textContent = 'Instruções copiadas. Agora cole na conversa com o Muse.';
+        } catch {
+          guideDetails.open = true;
+          const selection = window.getSelection();
+          const range = document.createRange();
+          range.selectNodeContents(guide);
+          selection.removeAllRanges();
+          selection.addRange(range);
+          feedback.textContent = 'Texto selecionado. Use a opção Copiar do seu navegador e cole no Muse.';
+        }
+      });
+
       document.querySelectorAll('[data-track-event]').forEach(function (link) {
         link.addEventListener('click', function () {
           if (typeof fbq === 'function') {
