@@ -19,15 +19,16 @@
       t.src=v;s=b.getElementsByTagName(e)[0];
       s.parentNode.insertBefore(t,s)}(window, document,'script',
       'https://connect.facebook.net/en_US/fbevents.js');
-      fbq('init', '1746607012973901');
+      fbq('set', 'autoConfig', false, '1505320271559872');
+      fbq('init', '1505320271559872');
       fbq('track', 'PageView');
     </script>
-    <noscript><img height="1" width="1" style="display:none"
-      src="https://www.facebook.com/tr?id=1746607012973901&ev=PageView&noscript=1"
-    /></noscript>
     <!-- End Meta Pixel Code -->
   </head>
   <body>
+    <noscript><img height="1" width="1" style="display:none" alt=""
+      src="https://www.facebook.com/tr?id=1505320271559872&amp;ev=PageView&amp;noscript=1"
+    ></noscript>
     <header class="site-header" aria-label="Cabecalho">
       <a class="brand" href="#muse" aria-label="Flux Studio AI">
         <span class="brand-mark">F</span>
@@ -359,6 +360,15 @@
       <a href="https://wa.me/5537988100700" target="_blank" rel="noopener" data-track-event="Contact" data-track-label="WhatsApp">WhatsApp</a>
     </footer>
     <script>
+      const fbclid = new URLSearchParams(window.location.search).get('fbclid');
+      if (fbclid && /^[\w.-]{1,300}$/.test(fbclid)) {
+        document.querySelectorAll('a[href^="https://fluxstudio-app.onrender.com"]').forEach((link) => {
+          const appUrl = new URL(link.href);
+          appUrl.searchParams.set('fbclid', fbclid);
+          link.href = appUrl.href;
+        });
+      }
+
       const copyButton = document.getElementById('muse-copy');
       const guide = document.getElementById('muse-text');
       const guideDetails = document.getElementById('muse-instrucoes');
