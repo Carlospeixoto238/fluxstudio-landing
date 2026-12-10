@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Incident Response Plan — FluxStudioAI</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.2em; margin-top: 1.5em; }
+  a { color: #0b5fff; }
+  .meta { color: #666; }
+  footer { margin-top: 2em; border-top: 1px solid #ddd; padding-top: 1em; }
+</style>
+</head>
+<body>
+<h1>Incident Response Plan — FluxStudioAI</h1>
+<p class="meta"><strong>Owner:</strong> Carlos Peixoto (individual developer, CPF, Brazil)<br>
+<strong>Contact:</strong> carlospeixoto238@gmail.com<br>
+<strong>Last updated:</strong> December 10, 2026<br>
+<strong>Scope:</strong> The FluxStudioAI TikTok Shop Partner Center custom app (service "FluxstudioAI"), used only for the owner's own two TikTok creator accounts.</p>
+
+<h2>1. Roles and responsibilities</h2>
+<p>FluxStudioAI is a one-person operation. The owner is the single point of contact for every security incident: detection, containment, reporting, and follow-up. There are no other roles, because there are no other people with access.</p>
+
+<h2>2. What counts as an incident</h2>
+<ul>
+<li>Unauthorized access, or suspected unauthorized access, to the Partner Center account, the app key, the app secret, or any access token.</li>
+<li>Any exposure, loss, or suspected exposure of credentials or of data retrieved through the TikTok Shop API.</li>
+<li>Any notification from TikTok, Meta, or a seller about suspicious activity involving the app.</li>
+</ul>
+
+<h2>3. Response steps</h2>
+<ol>
+<li><strong>Contain.</strong> Immediately revoke the affected access tokens and rotate the app secret in Partner Center. Change the Partner Center password if the account itself may be affected.</li>
+<li><strong>Assess.</strong> Determine what was accessed: which accounts, which credentials, and which data. The app only ever touches showcase data of the owner's own two creator accounts, so the exposure surface is limited to that.</li>
+<li><strong>Notify.</strong> Report the incident to TikTok through Partner Center support (ticket) without undue delay, and notify any affected seller by email. If the incident involves personal data, the owner will also notify the Brazilian National Data Protection Authority (ANPD) when required by the LGPD (Lei Geral de Proteção de Dados, Law 13,709/2018).</li>
+<li><strong>Recover.</strong> Re-issue credentials only after the cause is understood and fixed. Verify that no unauthorized showcase change remains.</li>
+<li><strong>Learn.</strong> Record what happened and what was changed to prevent recurrence.</li>
+</ol>
+
+<h2>4. Communication channels</h2>
+<ul>
+<li>TikTok: Partner Center support (ticket) — https://partner.tiktokshop.com</li>
+<li>Sellers: direct email.</li>
+<li>Owner contact for data subjects and for TikTok: carlospeixoto238@gmail.com</li>
+</ul>
+
+<h2>5. Review</h2>
+<p>This plan is reviewed whenever the app or its data handling changes, and at least once a year.</p>
+
+<footer><a href="https://www.fluxstudioai.com.br/">← Back to FluxStudioAI</a></footer>
+</body>
+</html>

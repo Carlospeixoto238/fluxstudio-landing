@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Information Security Policy — FluxStudioAI</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; line-height: 1.6; color: #222; max-width: 800px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 1.6em; }
+  h2 { font-size: 1.2em; margin-top: 1.5em; }
+  a { color: #0b5fff; }
+  .meta { color: #666; }
+  footer { margin-top: 2em; border-top: 1px solid #ddd; padding-top: 1em; }
+</style>
+</head>
+<body>
+<h1>Information Security Policy — FluxStudioAI</h1>
+<p class="meta"><strong>Owner:</strong> Carlos Peixoto (individual developer, CPF, Brazil)<br>
+<strong>Contact:</strong> carlospeixoto238@gmail.com<br>
+<strong>Last updated:</strong> December 10, 2026<br>
+<strong>Scope:</strong> This policy covers the FluxStudioAI TikTok Shop Partner Center custom app (service "FluxstudioAI"), used only to manage the showcases of the owner's own two TikTok creator accounts through the TikTok Shop Affiliate Creator API.</p>
+
+<h2>1. Organization</h2>
+<p>FluxStudioAI is a one-person operation. There are no employees, contractors, or third parties with access to the app, its credentials, or the data it processes. The owner is the sole operator and the sole person responsible for security.</p>
+
+<h2>2. Access control (least privilege)</h2>
+<ul>
+<li>Only the owner has access to the Partner Center account, the app key, the app secret, and the access tokens.</li>
+<li>Credentials are stored encrypted in the AI assistant's secure credential vault (Muse Secure Vault). They are never written in plain text, never sent in chat messages, and never shared with any other person.</li>
+<li>Access to the Partner Center account requires email-code login. Passwords are unique per service and stored in the secure vault.</li>
+<li>No other user account exists. If any additional person ever needs access, it will be granted explicitly, with the minimum scope required, and revoked when no longer needed.</li>
+</ul>
+
+<h2>3. Data classification and encryption</h2>
+<ul>
+<li>The app processes only showcase data of the owner's own two creator accounts (product lists in the showcase). It does not collect, store, sell, or share any third-party personal data.</li>
+<li>All API traffic uses HTTPS (TLS 1.2 or later). No unencrypted connections are used.</li>
+<li>Credentials and access tokens are stored encrypted at rest in the secure vault.</li>
+<li>No customer or end-user personal data is stored by the app. Product data retrieved from the API is used only to display and manage the owner's own showcase and is not retained longer than needed for that task.</li>
+</ul>
+
+<h2>4. Devices and daily operations</h2>
+<ul>
+<li>Work is done from the owner's personal devices (notebook and phone), protected by screen lock and passwords. Accounts use email-code verification.</li>
+<li>Devices run built-in antimalware (Windows Defender) and are kept updated.</li>
+<li>The owner works from a personal network only. There is no corporate network, no office network, and no network segregation program, because there is no multi-user environment to segregate.</li>
+</ul>
+
+<h2>5. Vulnerability management</h2>
+<ul>
+<li>The owner keeps personal devices and software updated.</li>
+<li>If a vulnerability or a suspected compromise is identified, the app secret is rotated immediately in Partner Center, affected access tokens are revoked, and the incident is reported to TikTok through Partner Center support.</li>
+<li>Security updates from TikTok, Meta, and the platform providers are applied promptly.</li>
+</ul>
+
+<h2>6. Incident response</h2>
+<p>See the separate <a href="/plano-resposta-incidentes.html">Incident Response Plan</a>. In short: the owner is the single point of contact, will contain the incident (revoke/rotate credentials), and will notify TikTok via Partner Center support and any affected sellers by email.</p>
+
+<h2>7. Review</h2>
+<p>This policy is reviewed whenever the app, its scope, or the way data is handled changes, and at least once a year.</p>
+
+<footer><a href="https://www.fluxstudioai.com.br/">← Back to FluxStudioAI</a></footer>
+</body>
+</html>
